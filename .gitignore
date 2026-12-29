@@ -1,9 +1,17 @@
+# Dependencies
+node_modules/
+
 # Compiler files
 cache/
+artifacts/
 out/
 
 # Broadcast logs
 broadcast/
 
-# Env
+# Environment files
 .env
+.env.*
+
+# OS files
+.DS_Store

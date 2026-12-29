@@ -206,7 +206,7 @@ contract StakingVault is Ownable2Step, Pausable, ReentrancyGuard {
         emit RewardsDurationUpdated(newDuration);
     }
 
-    /// @notice Change the lockup applied to stakes made from now on.
+    /// @notice Change the global lockup. Applies to all existing and future stakes.
     function setLockupDuration(uint256 newDuration) external onlyOwner {
         lockupDuration = newDuration;
         emit LockupDurationUpdated(newDuration);
